@@ -1,0 +1,7 @@
+{
+  "name": "pea-landing-dealers",
+  "private": true,
+  "dependencies": {
+    "@vercel/edge": "^1.2.1"
+  }
+}
